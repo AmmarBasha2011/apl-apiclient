@@ -1,20 +1,20 @@
 {
-  "name": "apiclient",
-  "package": "apiclient",
-  "version": "1.0.0",
-  "title": "مكتبة apiclient — مكتبة apiclient للغة APL للغة APL",
-  "description": "مكتبة apiclient للغة APL. كلمات عربية للغة APL تلف حزمة apiclient.",
-  "entry": "apiclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apiclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apiclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apiclient"
+ "name": "apiclient",
+ "package": "apiclient",
+ "version": "1.0.0",
+ "title": "مكتبة apiclient للغة APL",
+ "description": "مكتبة apiclient للغة APL. كلمات عربية للغة APL تلف حزمة apiclient.",
+ "entry": "apiclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apiclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apiclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apiclient"
 }
