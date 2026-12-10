@@ -3,7 +3,7 @@
  "package": "apiclient",
  "version": "1.0.0",
  "title": "مكتبة apiclient للغة APL",
- "description": "مكتبة apiclient للغة APL. كلمات عربية للغة APL تلف حزمة apiclient.",
+ "description": "بناء عملاء واجهات برمجية بأسماء عربية: تنفيذ الطلبات، والمصادقة بالمفتاح المشترك.",
  "entry": "apiclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
